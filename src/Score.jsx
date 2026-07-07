@@ -21,17 +21,25 @@ function Score() {
             <button className='bg-blue-500 px-8 py-3 text-white text-lg font-semibold
             rounded-xl m-2 hover:bg-blue-700 active:scale-95 transition-all duration-200 shadow-[0_0_10px_rgba(0,0,1)]'
             onClick={()=>{
-              setScore(score + 1);
+              setScore(score + 1 );
             }}>
              Increment
+            </button>
+
+             <button className='bg-green-500 px-8 py-3 text-white text-lg font-semibold
+            rounded-xl m-2 hover:bg-green-700 active:scale-95 transition-all duration-200 shadow-[0_0_10px_rgba(0,0,1)]'
+            onClick={()=>{
+              setScore(score > 0 ? score - 1 : 0);
+            }}>
+             Decrement
             </button>
 
              <button className='bg-blue-500 px-8 py-3 text-white text-lg font-semibold
             rounded-xl m-2 hover:bg-blue-700 active:scale-95 transition-all duration-200 shadow-[0_0_10px_rgba(0,0,1)]'
             onClick={()=>{
-              setScore(score + 1);
+              setScore(score = 0);
             }}>
-             Decrement
+             Reset
             </button>
         </div>
         
